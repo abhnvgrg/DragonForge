@@ -54,4 +54,4 @@ cd frontend/client && npm install && npm run dev    # dashboard on :5173
 
 ## Team
 
-[Abhinav Garg](https://github.com/abhnvgrg) and [Aditya Dwivedi](https://github.com/aditya123000). More detail in [TECHNICAL_DOCS.md](TECHNICAL_DOCS.md).
+[Abhinav Garg](https://github.com/abhnvgrg) and [Aditya Dwivedi](https://github.com/adi-dwi). More detail in [TECHNICAL_DOCS.md](TECHNICAL_DOCS.md).
